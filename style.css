@@ -1,0 +1,113 @@
+body{
+    background-image: url("images/image.png");
+    background-size: cover;
+}
+
+body, h1
+{
+    text-align: center;
+    color: #0e0c0cd9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+}
+
+#container
+{
+    background-color: #333;
+    color: white;
+    height: 450px;
+    width: 500px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.55);
+    font-family: Arial, sans-serif;
+    margin-top: 25px;
+}
+
+#display
+{
+    background-color: grey;
+    height: 50px;
+    width: 450px;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+    font-size: 24px;
+}
+
+button
+{
+    background-color: azure;
+    border-radius: 5px;
+    width: 100px;
+    height: 50px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.firstrow button
+{
+    background-color: chocolate;
+    color: white;
+    justify-content: center;
+}
+
+.secondrow .productbtn
+{
+    background-color: chocolate;
+    color: white;
+    justify-content: center;
+}
+
+.thirdrow .subbtn
+{
+    background-color: chocolate;
+    color: white;
+    justify-content: center;
+}
+
+.forthrow .addbtn
+{
+    background-color: chocolate;
+    color: white;
+    justify-content: center;
+}
+
+.fifthrow .equalbtn
+{
+    background-color: chocolate;
+    color: white;
+    justify-content: center;
+}
+
+.fifthrow .zerobtn
+{
+    width:205px
+}
+
+@media screen and (max-width: 600px) {
+    #container {
+        width: 90%;
+        height: auto;
+    }
+
+    #display {
+        width: 90%;
+        font-size: 18px;
+    }
+
+    button {
+        width: 80px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .fifthrow .zerobtn {
+        width: 170px;
+    }
+    
+}
