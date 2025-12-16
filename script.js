@@ -1,8 +1,5 @@
-const container = document.querySelector('.container');
 const display = document.getElementById('display');
 const buttons = document.getElementById('buttons');
-const ACbtn = document.querySelector('.ACbtn');
-const DELbtn = document.querySelector('.DELbtn');
 buttons.addEventListener('click', (e) => {
     if (e.target.tagName === 'BUTTON') {
         const buttonText = e.target.innerText;
